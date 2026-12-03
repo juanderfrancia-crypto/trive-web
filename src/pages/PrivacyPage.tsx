@@ -25,7 +25,7 @@ export function PrivacyPage() {
           <li><strong className="text-text-primary">Datos técnicos:</strong> token del dispositivo para notificaciones push, sistema operativo y versión de la aplicación.</li>
           <li><strong className="text-text-primary">Fotografía de perfil:</strong> de forma opcional, cargada por el usuario.</li>
           <li><strong className="text-text-primary">Datos del programa de referidos (conductores):</strong> código de referido generado por la Plataforma para cada conductor activo y, en caso de aplicar, el código del conductor que lo refirió. Estos datos se utilizan exclusivamente para calcular y acreditar los beneficios del programa de referidos.</li>
-          <li><strong className="text-text-primary">Datos de solicitudes de viaje al aeropuerto (pasajeros):</strong> origen del recorrido, aeropuerto de destino, fecha y hora de vuelo, número de pasajeros, precio ofrecido y notas opcionales. Estos datos son visibles para los conductores verificados de la Plataforma con el fin de facilitar la aceptación del viaje.</li>
+          <li><strong className="text-text-primary">Datos de solicitudes de viaje personalizado (pasajeros):</strong> origen del recorrido, destino (aeropuerto u otro lugar), fecha y hora, número de pasajeros, precio ofrecido y notas opcionales. Si el origen o el destino se ubican en el mapa, también se recopilan sus coordenadas exactas, usadas para calcular la línea de ruta y, mientras el viaje está en curso, para que el conductor y el pasajero vean la ubicación real del conductor en tiempo real. Estos datos son visibles para los conductores verificados de la Plataforma con el fin de facilitar la aceptación del viaje.</li>
           <li><strong className="text-text-primary">Número de cédula:</strong> obligatorio para todos los usuarios, para verificar tu identidad y evitar cuentas duplicadas.</li>
         </ul>
       </LegalSection>
@@ -40,7 +40,7 @@ export function PrivacyPage() {
           <li>Verificar la identidad de los conductores mediante revisión de documentos.</li>
           <li>Calcular calificaciones y reputación de usuarios.</li>
           <li>Gestionar el programa de referidos entre conductores y acreditar los beneficios correspondientes.</li>
-          <li>Conectar pasajeros con conductores para solicitudes de viaje al aeropuerto, mostrando la información de la solicitud a conductores verificados.</li>
+          <li>Conectar pasajeros con conductores para solicitudes de viaje personalizado (aeropuerto u otro destino), mostrando la información de la solicitud a conductores verificados y, mientras el viaje está en curso, la ubicación del conductor al pasajero.</li>
           <li>Verificar tu identidad y prevenir cuentas duplicadas.</li>
           <li>Mejorar la Plataforma mediante análisis estadísticos anonimizados.</li>
           <li>Cumplir obligaciones legales vigentes.</li>
